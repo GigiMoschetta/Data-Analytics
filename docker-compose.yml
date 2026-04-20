@@ -1,0 +1,7 @@
+services:
+  r-analysis:
+    build: .
+    volumes:
+      - ./analysis:/project/analysis
+      - ./data:/project/data
+      - ./output:/project/output

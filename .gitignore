@@ -1,0 +1,8 @@
+.claude/
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+output/
+.DS_Store
+*.Zone.Identifier
